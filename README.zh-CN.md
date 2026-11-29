@@ -2,7 +2,7 @@
 
 **支持 Chrome、Microsoft Edge（桌面端 & Android 手机端）与 Firefox（140+ 桌面端 & Android 手机端）的本地优先网页视频、双语字幕、多图 ZIP 与截图标注扩展（`v1.0.20`）——免伴侣程序、免注册账号，并附带 16 款支持 40 种语言的免费零上传本地网页工具。**
 
-[中文官网](https://onetapsave.com/zh/) · [English README](README.md) · [16 款免费本地工具箱](https://onetapsave.com/zh/tools/) · [2026 插件对比](https://onetapsave.com/zh/blog/web-video-image-extensions-compare-2026) · [Edge 插件推荐](https://onetapsave.com/zh/blog/best-edge-video-downloader-extensions-2026)
+[中文官网](https://onetapsave.com/zh/) · [English README](README.md) · [插件横评对比](COMPARISON.md) · [常见问题 FAQ](FAQ.md) · [16 款免费本地工具箱](https://onetapsave.com/zh/tools/)
 
 ---
 
@@ -53,5 +53,7 @@
 - [抖音视频怎么保存到电脑](https://onetapsave.com/zh/guides/save-douyin)
 - [M3U8 视频怎么保存成 MP4](https://onetapsave.com/zh/guides/m3u8-to-mp4)
 - [网页视频和图片保存插件怎么选？5 款插件对比](https://onetapsave.com/zh/blog/web-video-image-extensions-compare-2026)
+- [OneTap Save vs. 主流扩展与工具对比表（COMPARISON.md）](COMPARISON.md)
+- [常见问题汇总（FAQ.md）](FAQ.md)
 
 问题反馈可直接提 Issue 或发邮件至 `support@onetapsave.com`。

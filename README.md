@@ -2,7 +2,7 @@
 
 **Local-first video (MP4, HLS/M3U8, DASH), bilingual subtitle (`tx3g`), multi-image ZIP & screenshot extension (`v1.0.20`) for Google Chrome, Microsoft Edge (Desktop & Android), and Firefox (140+ Desktop & Android) — plus 16 free zero-upload browser tools in 40 languages.**
 
-[Official Website](https://onetapsave.com/) · [简体中文说明](README.zh-CN.md) · [16 Free Local Tools](https://onetapsave.com/tools/) · [2026 Extension Comparison](https://onetapsave.com/blog/best-video-downloader-extensions-2026) · [Edge Comparison](https://onetapsave.com/blog/best-edge-video-downloader-extensions-2026) · [Supported Sites (43+)](https://onetapsave.com/supported-sites)
+[Official Website](https://onetapsave.com/) · [简体中文说明](README.zh-CN.md) · [Plugin Comparison](COMPARISON.md) · [FAQ](FAQ.md) · [16 Free Local Tools](https://onetapsave.com/tools/) · [Supported Sites (43+)](https://onetapsave.com/supported-sites)
 
 ---
 
@@ -66,6 +66,8 @@ OneTap Save detects the video, audio, subtitles, and images that the web page yo
 - [Best Video Downloader Extensions for Microsoft Edge (2026)](https://onetapsave.com/blog/best-edge-video-downloader-extensions-2026)
 - [HLS & M3U8 Video Downloader — Local Merge vs. Online Sites](https://onetapsave.com/features/hls-m3u8-downloader)
 - [How to Save a Video from Any Website (2026)](https://onetapsave.com/guides/save-video-from-any-website)
+- [OneTap Save vs. Popular Downloaders & Capture Extensions (2026 Matrix)](COMPARISON.md)
+- [Frequently Asked Questions (FAQ)](FAQ.md)
 - [Supported Formats & Boundaries](SUPPORTED_FORMATS.md)
 
 ---
