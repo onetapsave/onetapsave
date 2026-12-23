@@ -2,7 +2,7 @@
 
 **Local-first browser extension (`v1.0.29`) for Google Chrome, Microsoft Edge (Desktop & Android), and Firefox (140+ Desktop & Android) — supporting 165+ sites for MP4/M3U8/DASH videos, 90+ e-commerce SKU ZIPs (WebP → JPG), 32-platform profile batch workbench, 30-platform comment CSV + AI analysis, offline Whisper subtitles, and privacy-blur screenshots — plus 20 free zero-upload browser tools in 40+ languages.**
 
-[Official Website](https://onetapsave.com/) · [简体中文说明](README.zh-CN.md) · [Plugin Comparison](COMPARISON.md) · [FAQ](FAQ.md) · [20 Free Local Tools](https://onetapsave.com/tools/) · [Supported Sites (165+)](https://onetapsave.com/supported-sites) · [Telegram Community](https://t.me/onetapsave)
+[Official Website](https://onetapsave.com/) · [Documentation](https://one-tap-save.mintlify.site/) · [简体中文说明](README.zh-CN.md) · [Plugin Comparison](COMPARISON.md) · [FAQ](FAQ.md) · [20 Free Local Tools](https://onetapsave.com/tools/) · [Supported Sites (165+)](https://onetapsave.com/supported-sites) · [Telegram Community](https://t.me/onetapsave)
 
 ---
 

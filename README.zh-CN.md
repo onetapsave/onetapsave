@@ -2,7 +2,7 @@
 
 **支持 Chrome、Microsoft Edge（桌面端 & Android 手机端）与 Firefox（140+ 桌面端 & Android 手机端）的本地优先网页视频、电商主图 SKU 打包、社媒主页批量工作台、评论导出 CSV、离线 Whisper 字幕与隐私打码长截图扩展（`v1.0.29`）——覆盖 165+ 站点、免伴侣程序、免注册账号，并附带 20 款免费零上传本地网页工具。**
 
-[中文官网](https://onetapsave.com/zh/) · [English README](README.md) · [插件横评对比](COMPARISON.md) · [常见问题 FAQ](FAQ.md) · [20 款免费本地工具箱](https://onetapsave.com/zh/tools/) · [165+ 支持站点](https://onetapsave.com/zh/supported-sites) · [Telegram 交流群](https://t.me/onetapsave)
+[中文官网](https://onetapsave.com/zh/) · [官方文档站](https://one-tap-save.mintlify.site/) · [English README](README.md) · [插件横评对比](COMPARISON.md) · [常见问题 FAQ](FAQ.md) · [20 款免费本地工具箱](https://onetapsave.com/zh/tools/) · [165+ 支持站点](https://onetapsave.com/zh/supported-sites) · [Telegram 交流群](https://t.me/onetapsave)
 
 ---
 
